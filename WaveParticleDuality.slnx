@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="WaveParticleDuality/WaveParticleDuality.vcxproj" Id="353a9663-bd73-4e98-a950-d926821fdfa5" />
+</Solution>
